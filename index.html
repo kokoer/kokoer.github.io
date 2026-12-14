@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狐吟月 · 月亮底下的小站</title>
+<meta name="description" content="狐吟月的小站——一个爱打游戏、爱养 OC 的非全职 VUP，和两个好哥们的视频都在这里。">
+<meta name="theme-color" content="#070b1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23101838'/%3E%3Cpath d='M62 18a34 34 0 1 0 20 58A30 30 0 0 1 62 18z' fill='%23ffe3ef'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== 顶栏 ===== -->
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="回到顶部">
+    <span class="brand-moon" aria-hidden="true"></span>
+    <span class="brand-name">狐吟月</span>
+  </a>
+  <nav class="nav" aria-label="主导航">
+    <a href="#about">关于我</a>
+    <a href="#videos">我的视频</a>
+    <a href="#bros">我的哥们</a>
+    <a class="nav-bili" href="https://space.bilibili.com/203063525" target="_blank" rel="noopener noreferrer">B站主页 <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <div class="hero-scene" aria-hidden="true">
+    <div class="stars" id="stars"></div>
+    <div class="moon-glow"></div>
+    <div class="moon"><span class="crater c1"></span><span class="crater c2"></span><span class="crater c3"></span></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="petals" id="petals"></div>
+
+    <!-- 小鲸鱼 -->
+    <div class="whale">
+      <svg viewBox="0 0 240 150" role="presentation">
+        <defs>
+          <linearGradient id="whaleBody" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#9fd8ff"/>
+            <stop offset="1" stop-color="#5d8ff0"/>
+          </linearGradient>
+          <linearGradient id="whaleBelly" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e6f4ff" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#c3e2ff" stop-opacity=".35"/>
+          </linearGradient>
+        </defs>
+        <!-- 喷水 -->
+        <g class="spout" fill="none" stroke="#bfe6ff" stroke-width="3" stroke-linecap="round" opacity=".85">
+          <path d="M74 32 C 70 20, 58 16, 50 22"/>
+          <path d="M74 32 C 74 18, 76 12, 80 6"/>
+          <path d="M74 32 C 80 20, 92 16, 100 22"/>
+          <circle cx="46" cy="18" r="2.4" fill="#bfe6ff" stroke="none"/>
+          <circle cx="82" cy="3" r="2.4" fill="#bfe6ff" stroke="none"/>
+          <circle cx="104" cy="18" r="2.4" fill="#bfe6ff" stroke="none"/>
+        </g>
+        <!-- 身体 -->
+        <path d="M28 80
+                 C 28 50, 62 36, 100 38
+                 C 130 39, 152 54, 168 72
+                 C 180 62, 192 48, 204 42
+                 C 208 54, 201 68, 186 80
+                 C 198 82, 210 94, 216 106
+                 C 202 108, 186 100, 174 88
+                 C 158 106, 128 116, 92 114
+                 C 58 112, 28 100, 28 80 Z" fill="url(#whaleBody)"/>
+        <!-- 肚皮 -->
+        <path d="M40 94 C 60 106, 112 108, 152 92 C 160 100, 140 112, 100 113 C 66 113, 46 104, 40 94 Z" fill="url(#whaleBelly)"/>
+        <!-- 胸鳍 -->
+        <path d="M96 98 C 100 112, 94 124, 84 126 C 90 118, 90 106, 96 98 Z" fill="#6fa6f5"/>
+        <!-- 眼睛 -->
+        <circle cx="62" cy="74" r="4" fill="#12224a"/>
+        <circle cx="60.6" cy="72.6" r="1.3" fill="#ffffff"/>
+        <!-- 腮红 -->
+        <ellipse cx="52" cy="84" rx="7" ry="4" fill="#ffb3d1" opacity=".55"/>
+      </svg>
+    </div>
+
+    <!-- 海面 -->
+    <div class="sea">
+      <svg class="wave wave-1" viewBox="0 0 1440 260" preserveAspectRatio="none">
+        <path d="M0,140 C 240,220 480,60 720,120 C 960,180 1200,80 1440,140 L1440,260 L0,260 Z" fill="#12204a"/>
+      </svg>
+      <svg class="wave wave-2" viewBox="0 0 1440 260" preserveAspectRatio="none">
+        <path d="M0,170 C 240,90 480,230 720,170 C 960,110 1200,210 1440,170 L1440,260 L0,260 Z" fill="#0d1738"/>
+      </svg>
+      <svg class="wave wave-3" viewBox="0 0 1440 260" preserveAspectRatio="none">
+        <path d="M0,200 C 240,150 480,250 720,210 C 960,170 1200,240 1440,200 L1440,260 L0,260 Z" fill="#080d22"/>
+      </svg>
+      <div class="moon-path" aria-hidden="true"></div>
+    </div>
+
+    <div class="stars-far" id="stars-far"></div>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>狐吟月_official · 个人小站</p>
+      <h1 class="hero-title">狐吟月</h1>
+      <p class="hero-tag">男孩子气的狐势，非全职 VUP。</p>
+      <p class="hero-desc">超喜欢打游戏，直播只是爱好，更多时候在养 OC。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#videos">看我的视频</a>
+        <a class="btn btn-ghost" href="https://space.bilibili.com/203063525" target="_blank" rel="noopener noreferrer">去 B 站找狐狐 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <div class="ring"></div>
+      <div class="avatar-frame">
+        <img src="assets/avatar-self.webp" alt="狐吟月的头像" width="320" height="320">
+      </div>
+      <span class="avatar-tag">狐狐</span>
+    </div>
+  </div>
+
+  <a class="scroll-hint" href="#about" aria-label="往下看"><span>往下游</span><i aria-hidden="true"></i></a>
+</section>
+
+<main>
+<!-- ===== 关于我 ===== -->
+<section class="section about" id="about">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <p class="kicker">ABOUT ME</p>
+      <h2 class="section-title">关于我</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card glass reveal">
+        <div class="about-top">
+          <img class="about-avatar" src="assets/avatar-self.webp" alt="狐吟月" width="96" height="96">
+          <div>
+            <h3 class="about-name">狐吟月</h3>
+            <p class="about-handle">@狐吟月_official</p>
+          </div>
+        </div>
+        <p class="about-bio">
+          我是狐吟月，也可以叫我狐狐、吟月。<br>
+          不是全职主播——直播只是爱好，游戏才是真的爱打。平时很大一部分时间都花在养 OC 上，脑子里住了很多小家伙。<br>
+          这里是我的小站：放我发过的视频，也放我两个好哥们的。随便逛逛，看得开心就好。
+        </p>
+        <div class="tags">
+          <span>超喜欢打游戏</span>
+          <span>直播只是爱好</span>
+          <span>养 OC</span>
+          <span>狐狐</span>
+        </div>
+      </div>
+
+      <aside class="about-side reveal">
+        <div class="stats">
+          <div class="stat">
+            <b class="stat-num" data-count="679">679</b>
+            <span class="stat-label">B站粉丝</span>
+          </div>
+          <div class="stat">
+            <b class="stat-num" data-count="1659">1659</b>
+            <span class="stat-label">B站获赞</span>
+          </div>
+          <div class="stat">
+            <b class="stat-num">18</b>
+            <span class="stat-label">公开视频</span>
+          </div>
+        </div>
+        <a class="btn btn-primary btn-wide" href="https://space.bilibili.com/203063525" target="_blank" rel="noopener noreferrer">去 B 站关注狐狐 <span aria-hidden="true">↗</span></a>
+        <p class="about-note">粉丝、获赞是截图那晚的数，还在慢慢涨。</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 我的视频 ===== -->
+<section class="section videos" id="videos">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <p class="kicker">MY VIDEOS</p>
+      <h2 class="section-title">我的视频</h2>
+      <p class="section-sub">从最新到最早，都是我发的。点封面直接跳去 B 站看。</p>
+    </div>
+    <div class="sortbar reveal" role="group" aria-label="视频排序">
+      <button class="sort-btn is-active" type="button" data-sort="new" aria-pressed="true">最新发布</button>
+      <button class="sort-btn" type="button" data-sort="hot" aria-pressed="false">播放最多</button>
+    </div>
+    <div class="video-grid" id="my-videos" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ===== 我的哥们 ===== -->
+<section class="section bros" id="bros">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <p class="kicker">MY BROS</p>
+      <h2 class="section-title">我的好哥们</h2>
+      <p class="section-sub">两个常挂在嘴边的哥们。他们的视频也很好看，顺手帮他们吆喝两声。</p>
+    </div>
+    <div class="bro-list" id="bro-list"></div>
+  </div>
+</section>
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer class="footer">
+  <div class="footer-inner reveal">
+    <div class="footer-moon" aria-hidden="true"></div>
+    <p class="footer-main">月亮底下，慢慢玩。</p>
+    <p class="footer-copy">© 2026 狐吟月 · 这里是狐狐自己的小角落</p>
+    <p class="footer-tiny">守门的鲸鱼：林梦执</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
